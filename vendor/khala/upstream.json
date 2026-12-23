@@ -1,12 +1,12 @@
 {
   "repository": "https://github.com/Dev-Jahn/khala-network",
-  "commit": "93fe702cbdd57d2bd62a7edd2b79b6ce7b3f8013",
-  "version": "0.9.15",
-  "sha256": "3307f10fda2bcb5465c201dc7ad0faa6bc393f298b3bb5abb6cb7e0e988ea62c",
+  "commit": "613fd21aa839c489aaa783f510503cf197aa4c92",
+  "version": "0.9.16",
+  "sha256": "1bc910daeddd26498e85df4d3984f45fad2669d27ab498715d76b18bea2b9650",
   "assets": {
-    "khala-link-darwin-amd64": "5c1b86d8c664b43407038a8a0c6073e7789e72da29e42ef1ef3bf6d43154d8ce",
-    "khala-link-darwin-arm64": "4b844b3e1ee90304e887597f5ac1999d90eac40bd29c9567ab138a544c2d9ac4",
-    "khala-link-linux-amd64": "888d8bbbd1de38e6ae37ce17fb881631cb7d6956574efad759f3f242ebd28c14",
-    "khala-link-linux-arm64": "c9005d2dae408cd12383494da2e66335fcdb153529c7658e8cd931ff217ffd21"
+    "khala-link-darwin-amd64": "7952b0767488229c533a165cf819ff3c02423ed222d5f0b22a176abdc5683942",
+    "khala-link-darwin-arm64": "090fabd2c0122637c0b7b70684da60612297eac28b7589dbb85a97e7398619d8",
+    "khala-link-linux-amd64": "de9cdd616eddc65a0a219ed99dc5adc1bf61a117d9324775ab9037862a5ab44f",
+    "khala-link-linux-arm64": "87070335a5d42c6f68509c88510b0fc2695864170f84ee38bd29765689d9b036"
   }
 }
